@@ -56,7 +56,7 @@ console.log("Country: " + country)
 let price = 12;
 let quantity = 5;
 
-let total = price * quantity;
+let total = price * quantity; 
 
 console.log(`Total is : ${total} dollars`)
 
